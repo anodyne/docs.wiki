@@ -18,11 +18,13 @@ Learn how to get up and running with Nova 3.
 
 You can (and should) use screenshots where it makes sense to illustrate something that's being written.
 
-There is an `images` folder that you can store your images for a page. Please make sure you're naming your images with a prefix of the page name and then something that explains what the image is (i.e. `upgrade-guide-options.png`). In your page, you can then reference the image with Markdown:
+There is an `images/docs/{version}` folder where you can store your images for a page. Please make sure you're putting your images in a folder with the name of the page and then a filename that explains what the image is (i.e. `upgrade-guide/options.png`). In your page, you can then reference the image with Markdown:
 
 ```md
-![alt text](images/upgrade-guide-options.png)
+![alt text](/images/docs/{version}/upgrade-guide/options.png)
 ```
+
+**Note:** the leading slash is important otherwise the images will not appear on the live site correctly.
 
 ## In-page table of contents
 
